@@ -7,10 +7,10 @@ Breast cancers may, however, cause no symptoms at all. For this reason, it is im
 
 Other symptoms of breast cancer may include:
 
-Breast or nipple pain
-Swelling, either in the whole breast or part of it
-Irritated skin
-New dimples in your breast
-Nipple discharge that is not breast milk
-Nipple retraction (when a nipple takes on a caved-in appearance)
-Redness, roughness, or thickening of the nipple or breast skin
+* Breast or nipple pain
+* Swelling, either in the whole breast or part of it
+* Irritated skin
+* New dimples in your breast
+* Nipple discharge that is not breast milk
+* Nipple retraction (when a nipple takes on a caved-in appearance)
+* Redness, roughness, or thickening of the nipple or breast skin
