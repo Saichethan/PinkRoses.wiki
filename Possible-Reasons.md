@@ -4,13 +4,20 @@ Some breast cancer risk factors are not in your control, but you may have the po
 
 ### Risk Factors that Cannot Be Changed
 
-### Gender: Breast cancer occurs nearly 100 times more often in women than in men.
-### Age: Two out of three women with invasive cancer are diagnosed after age 55.
-### Race/ethnicity: Caucasian women develop breast cancer slightly more often than African-American women. 
-### Family history and genetic factors: Your breast cancer risk increases if you have a close relative, such as a mother or sister with breast or ovarian cancer. 
-### Menstrual cycles that began before age 12: Women whose periods began early have a longer lifetime exposure to estrogen, which is linked to an increased risk of breast cancer.
-### Menopause that began after age 55: Late menopause also results in a longer lifetime exposure to estrogen, increasing a woman's risk of developing breast cancer.
-### Dense breast tissue: Older women with dense breast tissue, defined by a mammogram, are at increased risk. The cause of this is not currently well understood.
+### Gender:
+ Breast cancer occurs nearly 100 times more often in women than in men.
+### Age: 
+Two out of three women with invasive cancer are diagnosed after age 55.
+### Race/ethnicity: 
+Caucasian women develop breast cancer slightly more often than African-American women. 
+### Family history and genetic factors: 
+Your breast cancer risk increases if you have a close relative, such as a mother or sister with breast or ovarian cancer. 
+### Menstrual cycles that began before age 12: 
+Women whose periods began early have a longer lifetime exposure to estrogen, which is linked to an increased risk of breast cancer.
+### Menopause that began after age 55: 
+Late menopause also results in a longer lifetime exposure to estrogen, increasing a woman's risk of developing breast cancer.
+### Dense breast tissue: 
+Older women with dense breast tissue, defined by a mammogram, are at increased risk. The cause of this is not currently well understood.
 ### Lifestyle-Related Risk Factors
 * Alcohol consumption of more than one drink per day
 * Long-term, postmenopausal hormone replacement therapy (HRT)
